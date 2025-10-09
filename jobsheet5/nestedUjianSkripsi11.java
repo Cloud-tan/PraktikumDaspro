@@ -14,10 +14,8 @@ public class nestedUjianSkripsi11 {
                 System.out.println("Enter the number of guidance logs with supervisor2 = ");
         int supervisor2 = sc.nextInt();
 
-        if (free) {
-            
-        }
-            if (supervisor1 >= 8 && supervisor2 >= 4 ) {
+        if (free) {    
+            } if (supervisor1 >= 8 && supervisor2 >= 4 ) {
                 message = "All the requirements are met. The student may register for the thesis exam";
             } else if (supervisor1 < 8 && supervisor2 < 4) {
                 message = "Failed: Guidance logs with supervisor 1 are fewer than 8 AND supervisor 2 fewer than 4";
